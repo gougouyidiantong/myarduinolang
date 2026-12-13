@@ -1,0 +1,14 @@
+[project]
+name = "myarduinolang"
+version = "1.0.0"
+authors = [
+  { name = "刘雨晨" }
+]
+description = "Arduino中文脚本翻译器，生成ino代码，配合Arduino IDE 2使用"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
